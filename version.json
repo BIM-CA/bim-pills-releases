@@ -1,8 +1,8 @@
 {
-    "version": "1.6.2",
-    "notes": "**BIM Pills 1.6.2 «Cafeína»**\n\n- **F1 abre la ayuda de cada herramienta.** Con el cursor sobre un botón de BIM Pills, F1 abre su artículo en ayuda.bim-ca.com.\n- **Conector IA: filtros de vista completos.** Claude crea filtros con varias condiciones unidas por Y u O y todos los operadores de Revit, con los números en tus unidades; les da cualquier gráfico de Visibilidad/Gráficos, los edita, los ajusta en muchas vistas o plantillas, los quita, los borra con tu confirmación y crea filtros de selección.\n- **Conector IA más simple.** Abre directo en Servidor MCP, sin las pestañas Claude AI y MCP Personalizado, que no se usaban.\n\nSi vienes de una versión anterior a la 1.6.1, también recibes el arreglo de la licencia en Revit 2025/2026, Dividir tramos MEP, Caja de sección, Duplicar planos y la extensión de Claude Desktop.\n\nCompatible con Revit 2024-2027.",
-    "installer_url": "https://github.com/BIM-CA/bim-pills-releases/releases/download/v1.6.2/BIMPills-1-6-2-Setup.exe",
-    "installer_sha256": "c748e9e16d8f0e28dd300c05cec3069aa4250be45ee498cfe5b0ff6c6fe23881",
-    "installer_size": 13854413,
+    "version": "1.6.3",
+    "notes": "**BIM Pills 1.6.3 «Cafeína»**\n\n- **Auditar avisa antes de empezar.** Al pulsar Auditar, BIM Pills te dice que el escaneo puede tardar y tú decides si auditar ahora o dejarlo para después.\n- **Auditar muestra cuánto falta y se puede cancelar.** La ventana de análisis enseña el avance, el tiempo transcurrido y una estimación de lo que falta, y tiene un botón Cancelar.\n- **Instalador y PDF24.** Ya no se detiene diciendo que no detecta PDF24 cuando PDF24 Creator está instalado con su impresora «sin controlador»; ahora crea él mismo la impresora que BIM Pills necesita.\n\nCompatible con Revit 2024-2027.",
+    "installer_url": "https://github.com/BIM-CA/bim-pills-releases/releases/download/v1.6.3/BIMPills-1-6-3-Setup.exe",
+    "installer_sha256": "90bafb51722b96efe6cda8e043f482cb90c5c081489da30de145dead4f41f97f",
+    "installer_size": 13864386,
     "installer_signed": false
 }
