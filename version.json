@@ -1,8 +1,8 @@
 {
-    "version": "1.6.3",
-    "notes": "**BIM Pills 1.6.3 «Cafeína»**\n\n- **Auditar avisa antes de empezar.** Al pulsar Auditar, BIM Pills te dice que el escaneo puede tardar y tú decides si auditar ahora o dejarlo para después.\n- **Auditar muestra cuánto falta y se puede cancelar.** La ventana de análisis enseña el avance, el tiempo transcurrido y una estimación de lo que falta, y tiene un botón Cancelar.\n- **Instalador y PDF24.** Ya no se detiene diciendo que no detecta PDF24 cuando PDF24 Creator está instalado con su impresora «sin controlador»; ahora crea él mismo la impresora que BIM Pills necesita.\n\nCompatible con Revit 2024-2027.",
-    "installer_url": "https://github.com/BIM-CA/bim-pills-releases/releases/download/v1.6.3/BIMPills-1-6-3-Setup.exe",
-    "installer_sha256": "90bafb51722b96efe6cda8e043f482cb90c5c081489da30de145dead4f41f97f",
-    "installer_size": 13864386,
+    "version": "1.6.4",
+    "notes": "**BIM Pills 1.6.4 «Cafeína»**\n\n- **Exportar a PDF en raster.** En Configuración PDF, el desplegable **Procesamiento** ya hace que el plano o la vista salga rasterizado cuando eliges **Raster**; antes el PDF salía vectorial igual. Funciona con el motor nativo de Revit, con impresora del sistema y en el PDF combinado.\n- **Un solo control.** Se quitó la casilla «Usar siempre raster»; si la tenías marcada, el desplegable aparece en Raster.\n\nSi vienes de una versión anterior a la 1.6.3, también recibes el aviso, el tiempo restante y el botón Cancelar en Auditar, y el instalador que resuelve PDF24 con impresora «sin controlador».\n\nCompatible con Revit 2024-2027.",
+    "installer_url": "https://github.com/BIM-CA/bim-pills-releases/releases/download/v1.6.4/BIMPills-1-6-4-Setup.exe",
+    "installer_sha256": "e566a8e0f5b75f33e3581d69553235bc328883a919aa15ba05e8245bfa2e302c",
+    "installer_size": 13866025,
     "installer_signed": false
 }
