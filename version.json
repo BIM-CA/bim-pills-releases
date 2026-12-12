@@ -1,8 +1,8 @@
 {
-    "version": "1.6.4",
-    "notes": "**BIM Pills 1.6.4 «Cafeína»**\n\n- **Exportar a PDF en raster.** En Configuración PDF, el desplegable **Procesamiento** ya hace que el plano o la vista salga rasterizado cuando eliges **Raster**; antes el PDF salía vectorial igual. Funciona con el motor nativo de Revit, con impresora del sistema y en el PDF combinado.\n- **Un solo control.** Se quitó la casilla «Usar siempre raster»; si la tenías marcada, el desplegable aparece en Raster.\n\nSi vienes de una versión anterior a la 1.6.3, también recibes el aviso, el tiempo restante y el botón Cancelar en Auditar, y el instalador que resuelve PDF24 con impresora «sin controlador».\n\nCompatible con Revit 2024-2027.",
-    "installer_url": "https://github.com/BIM-CA/bim-pills-releases/releases/download/v1.6.4/BIMPills-1-6-4-Setup.exe",
-    "installer_sha256": "e566a8e0f5b75f33e3581d69553235bc328883a919aa15ba05e8245bfa2e302c",
-    "installer_size": 13866025,
+    "version": "1.6.5",
+    "notes": "**BIM Pills 1.6.5 «Cafeína»**\n\n- **Conector IA, etiquetas.** Claude etiqueta lo que se ve en tus vistas por categoría, tipo, valor de parámetro o filtro de vista (también lo que tus filtros colorean), con la etiqueta que elijas: de la categoría, multicategoría o de nota clave. Las regiones rellenadas ya se pueden etiquetar. Con o sin directriz, horizontal, vertical o siguiendo al elemento, y separada del elemento en mm de papel, por ejemplo hacia fuera de la fachada. También habitaciones, espacios, áreas y elementos vinculados.\n- **Copiar el etiquetado de una planta de ejemplo.** Etiqueta una planta a tu gusto y Claude etiqueta igual las demás: mismo tipo, mismo lado y misma distancia, aunque el elemento esté girado o simetrizado o la vista tenga otra escala.\n- **Revisar y ordenar etiquetas.** Qué falta por etiquetar en una vista, y cambiar el tipo, poner o quitar directrices, mover y alinear etiquetas existentes.\n- **Gestionar › Notas Clave.** En Revit 2025, 2026 y 2027 ya se abren, crean y guardan los archivos de notas clave; antes fallaba con «No data is available for encoding 1252».\n\nCompatible con Revit 2024-2027.",
+    "installer_url": "https://github.com/BIM-CA/bim-pills-releases/releases/download/v1.6.5/BIMPills-1-6-5-Setup.exe",
+    "installer_sha256": "417084ca5b228bc9c6e238dc5f2f5b83cb512bfb94ea7df286c24f848e03fd38",
+    "installer_size": 14052066,
     "installer_signed": false
 }
